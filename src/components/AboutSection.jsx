@@ -6,7 +6,7 @@ function AboutSection() {
       <h2 className="font-display text-2xl md:text-3xl font-bold tracking-tight border-l-4 border-[#6d28d9] dark:border-[#8b5cf6] pl-4">
         About Me
       </h2>
-      <div className="bg-white dark:bg-[#16113a] p-6 md:p-8 rounded-2xl border border-purple-100 dark:border-purple-950/40 shadow-sm">
+      <div className="bg-white dark:bg-[#071128] p-6 md:p-8 rounded-2xl border border-purple-100 dark:border-purple-950/40 shadow-sm">
         <p className="leading-relaxed text-slate-600 dark:text-slate-300">
           {profileData.bio} Sebagai mahasiswa TI di Politeknik Negeri
           Lhokseumawe, saya berkomitmen untuk terus mengeksplorasi teknologi

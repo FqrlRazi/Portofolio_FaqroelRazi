@@ -1,4 +1,5 @@
 // Import ikon menu hambuger, ikon tutup (close), dan ikon lampu
+import { useState } from "react";
 import { FaBars, FaXmark, FaSun, FaMoon } from "react-icons/fa6";
 
 function Navbar({ darkMode, setDarkMode }) {

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import projectsData from "../data/projects.json";
 
 function ProjectsSection() {

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -15,3 +16,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 # Portofolio_FaqroelRazi_using-React
+=======
+# Portofolio_FaqroelRazi
+Ini adalah project yang dikerjakan untuk praktikal React dan Tailwind mengikuti kelas Explore IT Class
+>>>>>>> 15269a424eda4b0d3996a1bcfe12be39ce7d5b10
