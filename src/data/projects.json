@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "judul": "TokoKopiGayo",
+    "deskripsi": "TokoKopiGayo adalah sebuah website e-commerce sederhana yang dirancang untuk memudahkan pengguna dalam membeli kopi khas Gayo secara online. Aplikasi ini menawarkan berbagai fitur seperti katalog produk, keranjang belanja, dan sistem pembayaran yang aman. Dengan menggunakan teknologi Flutter untuk frontend dan Laravel untuk backend, TokoKopiGayo memberikan pengalaman berbelanja yang cepat dan responsif bagi para pecinta kopi di seluruh Indonesia.",
+    "gambar": "../assets/toko_kopi_gayo.png",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "link": "https://tokokopigayo.vercel.app/"
+  },
+  {
+    "id": 2,
+    "judul": "Black Iron",
+    "deskripsi": "Black Iron adalah sebuah website sederhana yang dirancang untuk menampilkan informasi tentang penyewaaan sepeda motor. Website ini dibuat menggunakan HTML dan Tailwind CSS untuk memberikan tampilan yang modern dan responsif. Black Iron menyediakan fitur-fitur seperti katalog sepeda motor, informasi harga, dan formulir pemesanan online yang memudahkan pengguna dalam menyewa sepeda motor dengan cepat dan efisien.",
+    "gambar": "../assets/black_iron.png",
+    "tech": ["HTML", "Tailwind CSS"],
+    "link": "https://github.com/FqrlRazi/2025573010033_Workshop-Web-Dasar/tree/main/modul-5/tugas"
+  },
+  {
+    "id": 3,
+    "judul": "Todo List",
+    "deskripsi": "Ini adalah sebuah website sederhana yang dirancang untuk membantu pengguna dalam mengelola tugas-tugas mereka. Dengan menggunakan HTML, CSS, dan JavaScript murni, aplikasi ini memungkinkan pengguna untuk membuat, mengedit, dan menghapus daftar tugas dengan mudah. Fitur-fitur seperti penandaan tugas yang sudah selesai dan pengelompokan berdasarkan kategori juga tersedia untuk meningkatkan produktivitas pengguna dalam menyelesaikan pekerjaan mereka.",
+    "gambar": "../assets/TodoList.png",
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "link": "https://github.com/FqrlRazi/2025573010033_Workshop-Web-Dasar/tree/main/modul-6/tugas"
+  }
+]

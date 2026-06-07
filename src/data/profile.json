@@ -1,0 +1,12 @@
+{
+  "nama": "Faqroel Razi",
+  "peran": "Frontend Developer & Network System Administrator Junior",
+  "bio": "Mahasiswa TI di Politeknik Negeri Lhokseumawe yang berfokus pada pengembangan website development (React) dan Administrasi Jaringan.",
+  "kontak": {
+    "email": "https://mail.google.com/",
+    "github": "https://github.com/FqrlRazi",
+    "linkedin": "https://www.linkedin.com/",
+    "instagram": "https://www.instagram.com/"
+  },
+  "foto": "/assets/foto-profile.webp"
+}

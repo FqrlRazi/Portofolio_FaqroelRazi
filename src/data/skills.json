@@ -1,0 +1,24 @@
+[
+  {
+    "kategori": "Web Development",
+    "list": [
+      "React.js",
+      "Node.js",
+      "Tailwind CSS",
+      "Bootstrap"
+    ]
+  },
+  {
+    "kategori": "Networking & System Administration",
+    "list": [
+      "Linux (Ubuntu/Debian)",
+      "Network Automation",
+      "Cisco Packet Tracer",
+      "BIND9 DNS"
+    ]
+  },
+  {
+    "kategori": "Databases & Tools",
+    "list": ["MySQL", "MongoDB", "Git / GitHub"]
+  }
+]
